@@ -1,0 +1,5 @@
+homepage: "https://cokiq.com"
+documentation: "https://cokiq.com/docs/google-consent-mode-basic-vs-advanced"
+versions:
+  - sha: 1fdd746abc20dc542bfbbb1685719ef7cf150c8b
+    changeNotes: "Initial release: sets Google Consent Mode v2 defaults by region, applies a returning visitor's stored choice on Consent Initialization, loads the COKIQ consent banner and updates consent on every choice."
